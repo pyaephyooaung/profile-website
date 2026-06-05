@@ -1,0 +1,67 @@
+#div1 {
+    padding-top: 170px;
+}
+
+#div2 {
+    width: 7px;
+    height: 7px;
+    background-color: #ffa218;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+#photo {
+    padding: 0px;
+}
+#class1 {
+    display: inline-block;
+}
+
+#para{
+    font-size: 15px;
+    color: #6a6c72;
+    margin: 0px;
+    
+}
+
+#blog{
+    color: #505060;
+    font-size: 20px;
+    display: inline-block;
+}
+
+#more{
+    margin-left: 35px;
+}
+
+.box {
+    height: 100px;
+    margin-top: 30px;
+}
+
+#name1 {
+    width: 45px;
+    height: 45px;
+    background-color: #f4ebeb;
+    margin: 0 3px;
+    padding-top: 10px;
+    padding-left: 18px;
+    color: #111112;
+}
+
+#a2{
+    background: #282832;
+}
+
+#a3 {
+    font-size: 16px;
+}
+
+#a4 {
+    margin-top: 75px;
+}
+
+#footer{
+    background: #1b1b22;
+    
+}

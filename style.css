@@ -1,0 +1,206 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+#zoo{
+    font-size: 30px;
+}
+
+#middle{
+    padding-top: 300px;
+    padding-left: 200px;
+}
+
+#button{
+    border-radius: 50px;
+    width: 150px;
+    height: 50px;
+    animation-duration: 3s;
+}
+
+#button:hover{
+    background-color: #000000;
+    color: #ffffff;
+}
+
+#name1{
+    padding-left: 200px;
+    margin-top: 80px;
+}
+
+#name2{
+    padding-left: 200px;
+    margin-top: 50px;
+}
+
+#name3{
+    padding-left: 200px;
+    margin-top: 30px;
+}
+
+ul>li{
+    list-style: none;
+}
+
+#name4{
+    border-radius: 50px;
+    margin-left: 200px;
+    background-color: white;
+    color: black;
+    border-color: black;
+    width: 150px;
+    height: 50px;
+    margin-top: 30px;
+    
+}
+
+#name4:hover{
+    background-color: black;
+    color: white;
+    border-color: white;
+}
+
+#name5{
+    height: 550px;
+    width: 400px;
+    margin-left: 150px;
+}
+
+#name6{
+    margin-top: 100px;
+    margin-bottom: 90px;
+}
+
+#card {
+    background: rgb(215, 215, 215, 0.17);
+}
+
+.gallery-container{
+    padding:40px 0;
+}
+
+.gallery-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-weight:600;
+}
+
+/* Masonry layout */
+.gallery{
+    column-count:3;
+    column-gap:15px;
+}
+
+.gallery-item{
+    break-inside:avoid;
+    margin-bottom:15px;
+}
+
+.gallery-item img{
+    width:100%;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.gallery-item img:hover{
+    transform:scale(1.03);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+
+@media (max-width: 992px){
+    .gallery{
+        column-count:3;
+    }
+}
+
+@media (max-width: 768px){
+    .gallery{
+        column-count:2;
+    }
+}
+
+@media (max-width: 576px){
+    .gallery{
+        column-count:1;
+    }
+}
+
+#star {
+    display: inline-block;
+    color: #ffce39;
+}
+
+#logo1{
+    border-radius: 50%;
+    width: 90px;
+    border: 5px solid #ffffff;
+    margin:;
+}
+
+#logo2 {
+    display: flex;
+    align-items: center;
+    
+    padding: 20px 10px;
+}
+
+#photo {
+    padding: 0px;
+}
+
+#class1 {
+    display: inline-block;
+}
+
+#blog{
+    color: #505060;
+    font-size: 20px;
+    display: inline-block;
+}
+
+#para{
+    font-size: 15px;
+    color: #6a6c72;
+    margin: 0px;
+    
+}
+
+#more{
+    margin-left: 35px;
+}
+
+#log {
+    width: 200px;
+    
+}
+
+#raa{
+    height: 150px;
+}
+
+#rab{
+    height: 100px;
+}
+#div1{
+    font-size: 16px;
+}
+
+#div2 {
+    margin-top: 75px;
+}
+
+#div3 {
+    background: #282832;
+}
+
+#footer{
+    background: #1b1b22;
+    
+}
+
+#anm1 {
+    animation-duration: 2s;
+}
